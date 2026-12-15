@@ -1,0 +1,7 @@
+{
+  "name": "ayuda-frontend-tests",
+  "private": true,
+  "description": "Runs the original front-end tests against the unchanged wwwroot files.",
+  "scripts": { "test": "node run.cjs" },
+  "devDependencies": { "jspdf": "4.2.1", "jspdf-autotable": "5.0.8" }
+}

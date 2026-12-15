@@ -1,0 +1,26 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Launch AYUDA (ASP.NET Core) and Chrome",
+      "type": "coreclr",
+      "request": "launch",
+      "preLaunchTask": "build",
+      "program": "${workspaceFolder}/src/Ayuda.Web/bin/Debug/net10.0/Ayuda.Web.dll",
+      "cwd": "${workspaceFolder}/src/Ayuda.Web",
+      "env": { "ASPNETCORE_ENVIRONMENT": "Development" },
+      "console": "internalConsole",
+      "serverReadyAction": {
+        "pattern": "AYUDA CEBU is running at (https?://\\S+)",
+        "uriFormat": "%s",
+        "action": "debugWithChrome"
+      }
+    },
+    {
+      "type": "chrome",
+      "request": "launch",
+      "name": "Launch AYUDA in Chrome",
+      "url": "http://localhost:3000"
+    }
+  ]
+}

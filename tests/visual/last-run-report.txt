@@ -1,0 +1,5 @@
+70 screenshot pairs: 66 pixel-identical, 4 identical within rendering noise (<=2/255), 0 different
+NOISE mobile/donor-modal-pledge.png: max channel delta 1/255 in box (4, 115, 16, 331)
+NOISE mobile/household-history.png: max channel delta 1/255 in box (357, 861, 360, 901)
+NOISE mobile/official-all.png: max channel delta 1/255 in box (357, 882, 360, 922)
+NOISE mobile/public-register-role-household.png: max channel delta 1/255 in box (37, 373, 39, 459)

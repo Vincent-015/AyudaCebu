@@ -1,0 +1,15 @@
+# Visual Studio / build output
+.vs/
+bin/
+obj/
+*.user
+*.suo
+TestResults/
+node_modules/
+
+# Secrets
+.env
+.env.*
+
+# SQLite database (accounts, residency documents, password hashes)
+src/Ayuda.Web/data/*.sqlite*
